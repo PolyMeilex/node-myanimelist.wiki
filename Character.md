@@ -1,3 +1,5 @@
+####  For more info visit [https://jikan.docs.apiary.io/#reference/0/character](https://jikan.docs.apiary.io/#reference/0/character)
+
 To get character you need to create character object, like that:
 ```ts
 let character = Mal.character(id);
