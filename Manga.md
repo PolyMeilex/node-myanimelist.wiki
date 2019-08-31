@@ -1,3 +1,5 @@
+####  For more info visit [https://jikan.docs.apiary.io/#reference/0/manga](https://jikan.docs.apiary.io/#reference/0/manga)
+
 To get manga you need to create manga object, like so:
 ```ts
 let manga = Mal.manga(id);
