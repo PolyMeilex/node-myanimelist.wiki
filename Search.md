@@ -41,7 +41,7 @@ SearchParameters {
 let type = Mal.types.AnimeType.tv;
 let status = Mal.types.AnimeStatus.completed;
 let rated = Mal.types.Rating.pg13;
-let genre = Mal.types.AnimeGenre.Action;
+let genre = Mal.types.AnimeGenre.action;
 let order_by = Mal.types.AnimeOrderBy.score;
 let sort = Mal.types.Sort.descending;
 Mal.search().anime({ 
