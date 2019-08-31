@@ -1,4 +1,4 @@
-For more info visit [https://jikan.docs.apiary.io/#reference/0/search](https://jikan.docs.apiary.io/#reference/0/search)
+#### For more info visit [https://jikan.docs.apiary.io/#reference/0/search](https://jikan.docs.apiary.io/#reference/0/search)
 
 To search you need to create search object, like that:
 ```ts
