@@ -1,3 +1,5 @@
+####  For more info visit [https://jikan.docs.apiary.io/#reference/0/person](https://jikan.docs.apiary.io/#reference/0/person)
+
 To get person you need to create person object, like that:
 ```ts
 let person = Mal.person(id);
