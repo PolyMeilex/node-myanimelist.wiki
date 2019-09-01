@@ -14,7 +14,6 @@ Mal.search().character({ q: "Fate" });
 Each of those functions returns promise
 
 ## Posible Search Parameters
-
 ```ts
 SearchParameters {
 	q?:  string;
@@ -35,6 +34,8 @@ SearchParameters {
 	letter?:  string;
 }
 ```
+[AnimeGenres](https://github.com/PolyMeilex/node-myanimelist/wiki/Genre#anime-genres)  
+[MangaGenres](https://github.com/PolyMeilex/node-myanimelist/wiki/Genre#manga-genres)
 
 ## Example 
 ```js
