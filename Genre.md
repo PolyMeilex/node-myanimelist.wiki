@@ -3,14 +3,14 @@
 Anime/Manga items of the genre.  
 To get genre info you need to create genre object and select type of items, like so:
 ```ts
-Mal.genre().anime(Mal.types.AnimeGenre.Action, page?);
-//         .manga(Mal.types.MangaGenre.Action, page?)
+Mal.genre().anime(Mal.types.AnimeGenreId.Action, page?);
+//         .manga(Mal.types.MangaGenreId.Action, page?)
 ```
 Each of those functions returns promise
 
 ## Anime Genres
 ```ts
-enum AnimeGenre {
+enum AnimeGenreId {
   action = 1,
   adventure = 2,
   cars = 3,
@@ -58,7 +58,7 @@ enum AnimeGenre {
 ```
 ## Manga Genres
 ```ts
-enum MangaGenre {
+enum MangaGenreId {
   action = 1,
   adventure = 2,
   cars = 3,
