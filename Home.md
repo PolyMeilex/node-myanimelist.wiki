@@ -1,5 +1,7 @@
 Welcome to the node-myanimelist wiki!
 
+# Wiki is deprecated use [Doc](https://polymeilex.github.io/node-myanimelist/) instead
+
 * JikanApi Methods
 	* Mal.**[anime](https://github.com/PolyMeilex/node-myanimelist/wiki/Anime)**(id)
 	* Mal.**[manga](https://github.com/PolyMeilex/node-myanimelist/wiki/Manga)**(id) 
